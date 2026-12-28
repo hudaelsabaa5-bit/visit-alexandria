@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Visit Alexandria</title>
+    <meta name="description" content="Contact us and send your questions about visiting Alexandria.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <button id="menuBtn">☰</button>
+            <h2>Visit Alexandria</h2>
+            <ul id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="places.html">Places</a></li>
+                <li><a href="activities.html">Activities</a></li>
+                <li><a href="plan.html">Plan Your Visit</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h1>Contact Us</h1>
+            <p>Made by: Hoda Ibrahim</p>
+            <p>Course: Web Programming 1</p>
+
+            <h2>Send Us a Message</h2>
+            <form id="contactForm" novalidate>
+                <label for="name">Your Name:</label>
+                <input type="text" id="name" name="name">
+                <small id="nameError" class="error"></small>
+
+                <label for="email">Your Email:</label>
+                <input type="email" id="email" name="email">
+                <small id="emailError" class="error"></small>
+
+                <label for="message">Your Message:</label>
+                <textarea id="message" name="message"></textarea>
+                <small id="messageError" class="error"></small>
+
+                <button type="submit">Send Message</button>
+                <p id="formMessage"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Visit Alexandria - Discover the Pearl of the Mediterranean</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
